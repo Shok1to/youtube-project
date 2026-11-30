@@ -307,11 +307,11 @@ dialog::backdrop { background: #0c1d16dc; }
 .account-card h3 { margin-top: 12px; font: 500 clamp(2.7rem, 5vw, 4.75rem)/.96 var(--display); letter-spacing: -.04em; }
 .account-name { margin-top: 8px; font-weight: 700; line-height: 1.35; }
 .account-description { margin: 14px 0 20px; color: var(--home-muted, var(--muted)); }
-.account-card .lesson-play { margin-top: auto; }
+.account-card .button { margin-top: auto; }
 .account-photo { display: block; width: 100%; height: auto; aspect-ratio: 38 / 17; object-fit: cover; background: #264c3b; }
-.lesson-play .icon { width: 18px; }
+.account-card .button .icon { width: 18px; }
 .brokerage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.account-card .lesson-play:focus-visible { outline-offset: 3px; }
+.account-card .button:focus-visible { outline-offset: 3px; }
 
 .brokerages { padding-top: 0; }
 .brokerages > .wrap { padding-top: clamp(32px, 4.5vw, 62px); border-top: 1px solid var(--home-line); }
