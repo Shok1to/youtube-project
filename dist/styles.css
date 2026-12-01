@@ -102,7 +102,7 @@ svg.icon { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-w
 .about-actions .icon { width: 18px; height: 18px; }
 
 .video { display: block; min-width: 0; }
-.guide, .calculator-link-card, .account-card {
+.guide, .calculator-link-card {
   background: #fffdf6e8;
   border: 1px solid var(--line);
   border-radius: 15px;
@@ -271,7 +271,7 @@ dialog::backdrop { background: #0c1d16dc; }
 .home-page .hero .eyebrow, .home-page .category { color: var(--home-accent); }
 .home-page .intro, .home-page .about-copy, .home-page .read-time, .home-page .guide p:not(.category), .home-page .calculator-card-body p { color: var(--home-muted); }
 .home-page .about-panel { padding-bottom: clamp(26px, 4vw, 54px); border-bottom: 1px solid var(--home-line); }
-.home-page .guide, .home-page .calculator-link-card, .home-page .account-card, .home-page .topic-card { background: var(--home-card); border-color: var(--home-line); }
+.home-page .guide, .home-page .calculator-link-card, .home-page .topic-card { background: var(--home-card); border-color: var(--home-line); }
 .home-page .text-link, .home-page .youtube-link { color: var(--home-link); }
 .home-page .text-link:hover, .home-page .youtube-link:hover { color: var(--home-text); }
 .home-page .button.primary, .home-page .filters [aria-pressed="true"] { background: var(--home-button); color: var(--home-button-text); border-color: transparent; }
@@ -297,21 +297,7 @@ dialog::backdrop { background: #0c1d16dc; }
   .home-page .nav nav { background: var(--home-nav); border-color: var(--home-line); }
 }
 
-.learning { padding-top: 0; }
-.learning-head { align-items: end; }
-.learning-head p { margin-top: 10px; color: var(--home-muted, var(--muted)); }
-.account-grid, .brokerage-grid { display: grid; gap: clamp(12px, 1.9vw, 24px); }
-.account-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.account-card { display: flex; min-width: 0; flex-direction: column; overflow: hidden; }
-.account-card-body { display: flex; flex: 1; flex-direction: column; align-items: start; padding: clamp(17px, 2.1vw, 30px); }
-.account-card h3 { margin-top: 12px; font: 500 clamp(2.7rem, 5vw, 4.75rem)/.96 var(--display); letter-spacing: -.04em; }
-.account-name { margin-top: 8px; font-weight: 700; line-height: 1.35; }
-.account-description { margin: 14px 0 20px; color: var(--home-muted, var(--muted)); }
-.account-card .button { margin-top: auto; }
-.account-photo { display: block; width: 100%; height: auto; aspect-ratio: 38 / 17; object-fit: cover; background: #264c3b; }
-.account-card .button .icon { width: 18px; }
-.brokerage-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.account-card .button:focus-visible { outline-offset: 3px; }
+.brokerage-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1.9vw, 24px); }
 
 .brokerages { padding-top: 0; }
 .brokerages > .wrap { padding-top: clamp(32px, 4.5vw, 62px); border-top: 1px solid var(--home-line); }
@@ -331,14 +317,6 @@ dialog::backdrop { background: #0c1d16dc; }
 .brokerage-card .actions { padding-top: 10px; margin-top: auto; }
 .about + .planner { padding-top: 0; }
 
-@media (max-width: 940px) and (min-width: 731px) {
-  .account-card .button { padding-inline: 8px; font-size: .87rem; }
-}
-@media (max-width: 730px) {
-  .account-grid { grid-template-columns: 1fr; }
-  .account-photo { max-height: 215px; }
-  .learning-head { align-items: start; }
-}
 @media (max-width: 520px) {
   .brokerage-grid { grid-template-columns: 1fr; }
 }
